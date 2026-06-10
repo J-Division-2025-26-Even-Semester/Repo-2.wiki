@@ -1,1 +1,1 @@
-<img width="1448" height="1086" alt="WhatsApp Image 2026-06-10 at 13 05 59" src="https://github.com/user-attachments/assets/e36d9d99-373d-4adc-9c36-53a411d4c8df" />
+<img width="1447" height="964" alt="doc5hzuc" src="https://github.com/user-attachments/assets/234206f0-0108-4304-bb68-2a2f6b9dd42b" />
